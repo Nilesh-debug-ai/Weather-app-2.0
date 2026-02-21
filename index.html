@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body class="weather-sunny">
+    <video id="bg-video" autoplay muted loop playsinline></video>
+    <div class="ambient-bg"></div>
+    <div class="weather-effects" aria-hidden="true">
+        <div class="effect-sun"></div>
+        <div class="effect-cloud effect-cloud-one"></div>
+        <div class="effect-cloud effect-cloud-two"></div>
+        <div class="effect-rain"></div>
+        <div class="effect-snow"></div>
+    </div>
+    <div class="container">
+        <div class="time">
+            <h2 id="user">Let's explore your area</h2>
+            <button id="get-location">Share location!</button>
+                <h1 class="user_city"></h1>
+                <div class="user_local_time"></div>
+                <h2 class="user_temp"></h2>
+                <img src="" class="user_weather_icon" alt="">
+                <div class="weather-anim user-weather-anim" aria-hidden="true"></div>
+                <div class="user_des"></div>
+                <div class="user_humi"></div>
+                <div class="user_wind"></div>
+        </div>
+        <div class="card">
+            <div class="search">
+                <span class="material-symbols-outlined">search</span>
+                <input type="text" class="search-bar" name="" id="" placeholder="search">
+                <div class="search-suggestions hidden" id="search-suggestions"></div>
+            </div>
+
+            <div class="result">
+                <h2 class="city">Weather in Siliguri</h2>
+                <div class="local-time"></div>
+                <h1 class="temp">41&deg;C</h1>
+                <img src="https://openweathermap.org/img/wn/10d@2x.png" class="weather_icon" alt="">
+                <div class="weather-anim main-weather-anim" aria-hidden="true"></div>
+                <div class="description">Cloudy</div>
+                <div class="humidity">Humidity: 45%</div>
+                <div class="wind">Wind Speed: 6.2km/h</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
